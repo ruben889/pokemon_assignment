@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #e3350d;
+    text-align: center;
+}
+
+#team-builder {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#pokemon-search {
+    padding: 8px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #e3350d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 6px;
+}
+
+button:hover {
+    background-color: #c02d0b;
+}
+
+#pokemon-stage {
+    background: white;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#pokemon-stage-image {
+    width: 80px;
+    height: 80px;
+    image-rendering: pixelated;
+}
+
+select {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#team {
+    margin-top: 30px;
+}
+
+#team-members {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pokemon-card {
+    background: white;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 200px;
+}
+
+.pokemon-card img {
+    width: 60px;
+    height: 60px;
+    image-rendering: pixelated;
+}
+
+.pokemon-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+    color: #444;
+}

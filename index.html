@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pokemon Team Builder</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Pokemon Team Builder</h1>
+    <div id="team-builder">
+        <input type="text" id="pokemon-search" placeholder="Search for Pokemon">
+        <button onclick="getPokemon()">Find Pokemon</button>
+
+
+        <div id="pokemon-stage">
+            <h2 id="pokemon-stage-name">Current Pokemon:</h2>
+            <img id="pokemon-stage-image" src= "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/201.png" alt="Pokemon Image">
+            <select id="move1"></select>
+            <select id="move2"></select>
+            <select id="move3"></select>
+            <select id="move4"></select>
+                <button onclick="addPokemontoTeam(currentPokemon)">Add to Team</button>
+        </div>
+        <div id="team">
+            <h2>Your Team</h2>
+            <div id="team-members">
+                <!-- Team members will be added here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
